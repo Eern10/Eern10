@@ -6,11 +6,11 @@ I build native apps and voice workflows in Kolkata. Working in network operation
 
 ## Selected work
 
-### [01 · SkillType](SKILLTYPE.md)
+### [01 · UtterDraft](SKILLTYPE.md)
 
 A voice workspace for turning speech into text you can edit and reuse. Mac dictation can run locally. The iPhone and Android builds bring recording and review to mobile.
 
-[<img src="assets/skilltype-studio.svg" alt="Illustrated SkillType demo: recording waveform, editable transcript, and saved draft" width="960" />](SKILLTYPE.md)
+[<img src="assets/skilltype-studio.svg" alt="Illustrated UtterDraft demo: recording waveform, editable transcript, and saved draft" width="960" />](SKILLTYPE.md)
 
 [See the iPhone demo](SKILLTYPE.md#iphone-demo) · [Read the full case study](SKILLTYPE.md)
 
@@ -22,6 +22,6 @@ A voice workspace for turning speech into text you can edit and reuse. Mac dicta
 
 ## One decision that shows how I work
 
-If you change text fields while dictating on Mac, SkillType doesn’t paste into the new field. You can still pick up the transcript in History and paste it yourself.
+If you change text fields while dictating on Mac, UtterDraft doesn’t paste into the new field. You can still pick up the transcript in History and paste it yourself.
 
 **Based in Kolkata, India.** [GitHub activity](https://github.com/Eern10)
