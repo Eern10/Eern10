@@ -14,6 +14,10 @@ A voice workspace for turning speech into text you can edit and reuse. Mac dicta
 
 [See the iPhone demo](SKILLTYPE.md#iphone-demo) · [Read the full case study](SKILLTYPE.md)
 
+**Browse source:** [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) · [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) · [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main)
+
+*Source links require access to the private repository.*
+
 ## What I’m working on
 
 | Voice & native apps | Backend & operations |
