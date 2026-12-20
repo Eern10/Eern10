@@ -12,7 +12,7 @@ A voice workspace for turning speech into text you can edit and reuse. Mac dicta
 
 [<img src="assets/skilltype-studio.svg" alt="Illustrated SkillType demo: recording waveform, editable transcript, and saved draft" width="960" />](SKILLTYPE.md)
 
-[Read the case study and see what’s built →](SKILLTYPE.md)
+[See the iPhone demo](SKILLTYPE.md#iphone-demo) · [Read the full case study](SKILLTYPE.md)
 
 ## What I’m working on
 
