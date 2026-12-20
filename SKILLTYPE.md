@@ -13,12 +13,12 @@ Voice notes are quick to capture and slow to untangle. UtterDraft turns spoken t
 <table>
 <tr><th>Home</th><th>Dictation</th></tr>
 <tr>
-<td><img src="assets/home.jpg" alt="UtterDraft iPhone Home with Start dictation, Quick tools and the four bottom tabs" width="270" /></td>
+<td><img src="assets/utterdraft-home.jpg" alt="UtterDraft iPhone Home with Start dictation, Quick tools and the four bottom tabs" width="270" /></td>
 <td><img src="assets/dictation.jpg" alt="UtterDraft iPhone Dictation screen with speech language picker and Record button" width="270" /></td>
 </tr>
 </table>
 
-Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start dictation** opens the language picker and recording controls. These screenshots were captured before the rename to UtterDraft. No recording or transcription was tested for these screenshots.
+Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start dictation** opens the language picker and recording controls. No recording or transcription was tested for these screenshots.
 
 ### How it works
 
