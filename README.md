@@ -1,24 +1,27 @@
-<img src="assets/profile-header.svg" alt="Shreyam Koner · Building voice-first software" width="960" />
+<img src="assets/profile-header.svg" alt="Shreyam Koner · I build software you can talk to" width="960" />
 
 # Shreyam Koner
 
-I’m a computer science graduate in Kolkata building voice-first software. My day job in network operations has taught me how much a clear handover matters. I bring that perspective to the products I build: keep the original, make edits easy to review, and never guess at a technical detail.
+I build native apps and voice workflows in Kolkata. Working in network operations taught me what makes an incident handover useful: keep the original details, make the next step easy to find, and never guess when the facts aren’t there.
 
-## Featured project · SkillType
+## Selected work
 
-**A voice workspace that turns speech into text you can edit and reuse.** The macOS build runs dictation locally. The mobile builds explore a simpler record → review → save workflow.
+### [01 · SkillType](SKILLTYPE.md)
 
-[Read the SkillType case study](SKILLTYPE.md)
+A voice workspace for turning speech into text you can edit and reuse. Mac dictation can run locally. The iPhone and Android builds bring recording and review to mobile.
 
-## What I work with
+[<img src="assets/skilltype-studio.svg" alt="Illustrated SkillType demo: recording waveform, editable transcript, and saved draft" width="960" />](SKILLTYPE.md)
 
-| Area | Tools |
+[Read the case study and see what’s built →](SKILLTYPE.md)
+
+## What I’m working on
+
+| Voice & native apps | Backend & operations |
 | --- | --- |
-| Native apps | SwiftUI · Kotlin |
-| Backend prototypes | JavaScript · Node.js · SQLite |
-| Speech and testing | whisper.cpp · Android Emulator · iOS Simulator |
-| Operations | VoIP · SIP · SQL · Git |
+| SwiftUI and Kotlin clients · local transcription with whisper.cpp · transcript review | Node.js and SQLite prototypes · VoIP and SIP troubleshooting · SQL reporting |
 
-## Find me
+## One decision that shows how I work
 
-[GitHub](https://github.com/Eern10) · Kolkata, India
+If you change text fields while dictating on Mac, SkillType doesn’t paste into the new field. You can still pick up the transcript in History and paste it yourself.
+
+**Based in Kolkata, India.** [GitHub activity](https://github.com/Eern10)
