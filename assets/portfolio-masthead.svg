@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="t d">
+<title id="t">Shreyam Koner, developer in Kolkata</title><desc id="d">Voice software, native apps, and workflow automation. An illustrated waveform resolves into lines of text.</desc>
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#478776" opacity=".34"/></pattern><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#132A25"/><stop offset="1" stop-color="#20463B"/></linearGradient><clipPath id="edge"><rect x="1" y="1" width="958" height="300" rx="15"/></clipPath></defs>
+<g clip-path="url(#edge)">
+<rect width="960" height="302" fill="#F4F1E7"/>
+<path d="M535 0H960V302H492Z" fill="url(#bg)"/>
+<path d="M585 27H930V269H553Z" fill="url(#dots)"/>
+<path d="M38 226H479" fill="none" stroke="#CCD7CA"/>
+<g font-family="monospace" font-size="16" letter-spacing="1.1" fill="#25644F"><text x="39" y="51">DEVELOPER PORTFOLIO</text><text x="39" y="260">KOLKATA, INDIA</text></g>
+<text x="35" y="133" fill="#162B23" font-family="Georgia,serif" font-weight="700" font-size="58">Shreyam Koner</text>
+<text x="39" y="179" fill="#294038" font-family="Arial,sans-serif" font-size="23">Native apps, voice, and automation</text>
+<path d="M561 153H914M561 203H914M561 102H914" stroke="#80C4AF" stroke-opacity=".2"/>
+<g stroke="#9DE4C2" stroke-width="5" stroke-linecap="round"><path d="M564 147v12" opacity="1"/><path d="M574 143v20" opacity="1"/><path d="M584 140v26" opacity="1"/><path d="M594 131.5v43" opacity="1"/><path d="M604 136.5v33" opacity="1"/><path d="M614 124v58" opacity="1"/><path d="M624 110v86" opacity="1"/><path d="M634 97v112" opacity="1"/><path d="M644 118.5v69" opacity="1"/><path d="M654 131.5v43" opacity="1"/><path d="M664 124.5v57" opacity="1"/><path d="M674 104v98" opacity="1"/><path d="M684 88v130" opacity="1"/><path d="M694 108.5v89" opacity="1"/><path d="M704 124.5v57" opacity="1"/><path d="M714 137.5v31" opacity="1"/><path d="M724 130v46" opacity="1"/><path d="M734 118.5v69" opacity="1"/><path d="M744 131.5v43" opacity="1"/><path d="M754 140.5v25" opacity=".55"/><path d="M764 145v16" opacity=".55"/><path d="M774 147.5v11" opacity=".55"/></g>
+<path d="M791 153h29m-6-6 6 6-6 6" fill="none" stroke="#D8A86E" stroke-width="2"/>
+<rect x="834" y="111" width="78" height="84" rx="9" fill="#F8F0DB"/>
+<path d="M850 132h40m-40 10h46m-46 10h35m-35 10h43m-43 10h25" stroke="#477465" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="monospace" font-size="14" fill="#B7DFCF" letter-spacing="1"><text x="559" y="260">01 / VOICE</text><text x="825" y="260">02 / DRAFT</text></g>
+</g><rect x="1" y="1" width="958" height="300" rx="15" fill="none" stroke="#83978A"/></svg>
