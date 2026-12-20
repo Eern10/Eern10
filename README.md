@@ -18,6 +18,12 @@ A voice workspace for turning speech into text you can edit and reuse. Mac dicta
 
 *Source links require access to the private repository.*
 
+## UtterDraft tech stack
+
+![Swift / SwiftUI](https://img.shields.io/badge/Swift%20%2F%20SwiftUI-B23E26?style=flat-square&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6538C8?style=flat-square&logo=kotlin&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android%20SDK-146547?style=flat-square&logo=android&logoColor=white) ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-146547?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-2D6533?style=flat-square&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-155B83?style=flat-square&logo=sqlite&logoColor=white)
+
+SwiftUI on Mac and iPhone, Kotlin on Android, whisper.cpp for local Mac dictation, and a Node.js + SQLite backend prototype. [See the stack by platform](SKILLTYPE.md#tech-stack).
+
 ## What I’m working on
 
 | Voice & native apps | Backend & operations |
