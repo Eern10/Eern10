@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="221" viewBox="0 0 960 221" role="img" aria-labelledby="t d">
+<title id="t">UtterDraft’s safe insertion check</title><desc id="d">Same text field: insert the draft. Different field: skip the paste and keep the draft in History.</desc>
+<rect x="1" y="1" width="958" height="219" rx="15" fill="#152D27" stroke="#467364"/>
+<text x="28" y="38" fill="#A4DEC8" font-family="monospace" font-size="16" letter-spacing="1">MACOS / SAFE INSERTION</text>
+<path d="M367 132h52m0 0v-42h33m-33 42v44h33m-7-92 7 6-7 6m0 74 7 6-7 6" fill="none" stroke="#96BDAC" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="28" y="64" width="339" height="132" rx="13" fill="#243F36" stroke="#638D7E"/>
+<text x="49" y="110" fill="#F7F2E5" font-family="Arial,sans-serif" font-size="26" font-weight="700">Check the active field</text>
+<text x="49" y="150" fill="#D3E2DA" font-family="Arial,sans-serif" font-size="19">Before inserting the transcript</text>
+<rect x="464" y="55" width="469" height="69" rx="12" fill="#DBEFE2"/>
+<rect x="464" y="140" width="469" height="69" rx="12" fill="#F6E6CA"/>
+<g fill="#223C31" font-family="Arial,sans-serif" font-size="25" font-weight="700"><text x="489" y="98">Same field: insert the draft</text><text x="489" y="183">Field changed: keep it in History</text></g>
+</svg>
