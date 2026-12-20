@@ -4,6 +4,8 @@
 
 Voice notes are quick to capture and slow to untangle. UtterDraft turns spoken thoughts into drafts you can inspect, correct and use again.
 
+[See the iPhone demo](#iphone-demo) · [Explore the tech stack](#tech-stack) · [Read the Mac design decision](#design-decision-never-paste-into-the-wrong-field)
+
 <img src="assets/skilltype-studio.svg" alt="Illustrated recording and transcript-review workflow with a sample handover" width="960" />
 
 *Product illustration with a sample transcript, not a screenshot.*
@@ -41,9 +43,13 @@ Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start d
 | Android | ![Android SDK](https://img.shields.io/badge/Android%20SDK-146547?style=flat-square&logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6538C8?style=flat-square&logo=kotlin&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-164852?style=flat-square&logo=gradle&logoColor=white) | Native Android Views and SpeechRecognizer; SharedPreferences for local storage. |
 | Backend prototype | ![Node.js](https://img.shields.io/badge/Node.js-2D6533?style=flat-square&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-155B83?style=flat-square&logo=sqlite&logoColor=white) | Optional speech and billing gateway in the source. This is not a claim of a live deployment or live payments. |
 
-### Why the original matters
+## Design decision: Never paste into the wrong field
 
-Recognition can get a name, deadline or technical code wrong. The Mac workflow lets you compare with the original recognition. It also checks that the intended field is still active before inserting text, so a window switch doesn’t send the transcript somewhere unintended.
+<img src="assets/safe-insertion.svg" alt="Safe insertion on Mac: same field means insert; a changed field means keep the draft in History." width="960" />
+
+A dictated reply might finish processing after you’ve switched from a ticket editor to a chat. UtterDraft checks the destination before inserting. If the original field no longer matches, it keeps the transcript in History so you can review and paste it yourself.
+
+The same principle applies to recognition errors: if the app gets a name, deadline, or SIP code wrong, you can compare against the original recognition instead of losing it after cleanup.
 
 > **Development preview.** This case study is public; the source links require access to the private repo. Test builds and user recordings are not public. This page doesn’t link to an App Store or Google Play release.
 
