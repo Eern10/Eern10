@@ -1,27 +1,29 @@
-<img src="assets/skilltype-header.svg" alt="SkillType · Speak. Edit. Make it yours." width="960" />
+<img src="assets/skilltype-header.svg" alt="SkillType · From spoken thought to usable text" width="960" />
 
 # SkillType
 
-Voice notes are fast to capture and slow to untangle. I’m building SkillType to turn them into editable text without making you retype a whole thought.
+Voice notes are quick to capture and slow to untangle. SkillType turns spoken thoughts into drafts you can inspect, correct and use again.
 
-## The workflow
+<img src="assets/skilltype-studio.svg" alt="Illustrated recording and transcript-review workflow with a sample handover" width="960" />
 
-1. **Record.** Start a take and speak naturally.
-2. **Review.** Check the transcript before copying, sharing, or inserting it.
-3. **Reuse.** Open saved drafts or notes when you need them again.
+*Product illustration with a sample transcript, not a screenshot.*
 
-## What’s built
+### How it works
 
-| Platform | Build scope | What still needs testing |
+**Record** a short take → **Review** and edit the transcript → **Reuse** it from History, or copy and share.
+
+<img src="assets/skilltype-platforms.svg" alt="Three native builds: macOS, iPhone, and Android" width="960" />
+
+| Where | What’s built | Still to verify |
 | --- | --- | --- |
-| macOS | Local dictation, editable transcript history, phrase replacements, and reviewed insertion into supported editors | More real-world accuracy and insertion checks |
-| iPhone | Native recording, playback, transcript review and sharing; a separate typing keyboard | Physical-device dictation and keyboard testing |
-| Android | In-app dictation, local history, saved tool entries, and per-entry deletion | Offline speech recognition on physical phones across languages |
+| macOS | Local dictation, editable history, phrase replacements, and checked insertion into supported editors | More field-switch and speech-accuracy testing in everyday use |
+| iPhone | Recording, playback, transcript review and sharing; a separate typing keyboard | Dictation and keyboard on a physical iPhone |
+| Android | In-app dictation, local transcript history, and separate saved lists for tools | Offline speech across languages on physical phones |
 
-## One design decision I’d keep
+### Why the original matters
 
-If the active text field changes while you’re dictating on Mac, inserting into the wrong window is worse than an extra click. SkillType checks the destination before inserting and keeps the transcript available for manual reuse if insertion isn’t safe.
+Recognition can get a name, deadline or technical code wrong. The Mac workflow lets you compare with the original recognition. It also checks that the intended field is still active before inserting text, so a window switch doesn’t send the transcript somewhere unintended.
 
-## Status
+> **Development preview.** This case study is public; the app source, test builds, and user recordings are not. This page doesn’t link to an App Store or Google Play release.
 
-SkillType is in development. This case study is public; app source, test builds, and user recordings are not. There’s no App Store or Google Play release linked here.
+[← Back to Shreyam’s profile](https://github.com/Eern10)
