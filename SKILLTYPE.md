@@ -1,8 +1,8 @@
-<img src="assets/skilltype-header.svg" alt="SkillType · From spoken thought to usable text" width="960" />
+<img src="assets/skilltype-header.svg" alt="UtterDraft · From spoken thought to usable text" width="960" />
 
-# SkillType
+# UtterDraft
 
-Voice notes are quick to capture and slow to untangle. SkillType turns spoken thoughts into drafts you can inspect, correct and use again.
+Voice notes are quick to capture and slow to untangle. UtterDraft turns spoken thoughts into drafts you can inspect, correct and use again.
 
 <img src="assets/skilltype-studio.svg" alt="Illustrated recording and transcript-review workflow with a sample handover" width="960" />
 
@@ -13,12 +13,12 @@ Voice notes are quick to capture and slow to untangle. SkillType turns spoken th
 <table>
 <tr><th>Home</th><th>Dictation</th></tr>
 <tr>
-<td><img src="assets/home.jpg" alt="SkillType iPhone Home with Start dictation, Quick tools and the four bottom tabs" width="270" /></td>
-<td><img src="assets/dictation.jpg" alt="SkillType iPhone Dictation screen with speech language picker and Record button" width="270" /></td>
+<td><img src="assets/home.jpg" alt="UtterDraft iPhone Home with Start dictation, Quick tools and the four bottom tabs" width="270" /></td>
+<td><img src="assets/dictation.jpg" alt="UtterDraft iPhone Dictation screen with speech language picker and Record button" width="270" /></td>
 </tr>
 </table>
 
-Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start dictation** opens the language picker and recording controls. No recording or transcription was tested for these screenshots.
+Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start dictation** opens the language picker and recording controls. These screenshots were captured before the rename to UtterDraft. No recording or transcription was tested for these screenshots.
 
 ### How it works
 
