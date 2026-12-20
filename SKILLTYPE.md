@@ -26,16 +26,16 @@ Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start d
 
 <img src="assets/skilltype-platforms.svg" alt="Three native builds: macOS, iPhone, and Android" width="960" />
 
-| Where | What’s built | Still to verify |
+| Platform source | What’s built | Still to verify |
 | --- | --- | --- |
-| macOS | Local dictation, editable history, phrase replacements, and checked insertion into supported editors | More field-switch and speech-accuracy testing in everyday use |
-| iPhone | Recording, playback, transcript review and sharing; a separate typing keyboard | Dictation and keyboard on a physical iPhone |
-| Android | In-app dictation, local transcript history, and separate saved lists for tools | Offline speech across languages on physical phones |
+| [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) | Local dictation, editable history, phrase replacements, and checked insertion into supported editors | More field-switch and speech-accuracy testing in everyday use |
+| [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) | Recording, playback, transcript review and sharing; a separate typing keyboard | Dictation and keyboard on a physical iPhone |
+| [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main) | In-app dictation, local transcript history, and separate saved lists for tools | Offline speech across languages on physical phones |
 
 ### Why the original matters
 
 Recognition can get a name, deadline or technical code wrong. The Mac workflow lets you compare with the original recognition. It also checks that the intended field is still active before inserting text, so a window switch doesn’t send the transcript somewhere unintended.
 
-> **Development preview.** This case study is public; the app source, test builds, and user recordings are not. This page doesn’t link to an App Store or Google Play release.
+> **Development preview.** This case study is public; the source links require access to the private repo. Test builds and user recordings are not public. This page doesn’t link to an App Store or Google Play release.
 
 [← Back to Shreyam’s profile](https://github.com/Eern10)
