@@ -26,13 +26,25 @@ Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start d
 
 **Record** a short take → **Review** and edit the transcript → **Reuse** it from History, or copy and share.
 
-<img src="assets/skilltype-platforms.svg" alt="Three native builds: macOS, iPhone, and Android" width="960" />
+<table>
+<tr>
+<td width="33%"><a href="https://github.com/Eern10/skilltype/tree/main/Sources"><img src="assets/source-card-macos.svg" width="310" alt="Browse Mac source code" /></a></td>
+<td width="33%"><a href="https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources"><img src="assets/source-card-ios.svg" width="310" alt="Browse iPhone source code" /></a></td>
+<td width="33%"><a href="https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main"><img src="assets/source-card-android.svg" width="310" alt="Browse Android source code" /></a></td>
+</tr>
+</table>
 
 | Platform source | What’s built | Still to verify |
 | --- | --- | --- |
 | [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) | Local dictation, editable history, phrase replacements, and checked insertion into supported editors. [Mac AI review: design and tests](https://github.com/Eern10/skilltype/pull/3) (draft PR) | More field-switch and speech-accuracy testing in everyday use |
 | [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) | Recording, playback, transcript review and sharing; a separate typing keyboard | Dictation and keyboard on a physical iPhone |
 | [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main) | In-app dictation, local transcript history, and separate saved lists for tools | Offline speech across languages on physical phones |
+
+## Inside Mac transcript review
+
+[<img src="assets/mac-transcript-flow.svg" width="800" alt="Mac transcript review: Whisper transcribes, Dictionary entries inform local Qwen suggestions, and the user decides whether to apply them." />](https://github.com/Eern10/skilltype/pull/3)
+
+[Read the draft implementation and tests](https://github.com/Eern10/skilltype/pull/3) · [See the local setup guide](https://github.com/Eern10/skilltype/blob/feature/local-transcript-review/docs/transcript-review.md)
 
 ## Tech stack
 
