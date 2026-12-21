@@ -2,7 +2,7 @@
 
 # UtterDraft
 
-Voice notes are quick to capture and slow to untangle. UtterDraft turns spoken thoughts into drafts you can inspect, correct and use again.
+I wanted the speed of a voice note and the control of a text editor. With UtterDraft, I can say a quick update, fix a misheard name or number, and send the text without asking someone to replay a recording.
 
 [See the iPhone demo](#iphone-demo) · [Explore the tech stack](#tech-stack) · [Read the Mac design decision](#design-decision-never-paste-into-the-wrong-field)
 
@@ -20,11 +20,11 @@ Voice notes are quick to capture and slow to untangle. UtterDraft turns spoken t
 </tr>
 </table>
 
-Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start dictation** opens the language picker and recording controls. No recording or transcription was tested for these screenshots.
+I took these screenshots in the iPhone 17 Pro Simulator. Tap **Start dictation** on Home to see the language picker and recording controls. The screenshots show the interface; they don’t verify recording or transcription.
 
 ### How it works
 
-**Record** a short take → **Review** and edit the transcript → **Reuse** it from History, or copy and share.
+Record a short take, read back what the app heard, and fix anything it got wrong. Then copy it, share it, or come back to it in History.
 
 <table>
 <tr>
@@ -56,16 +56,16 @@ Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start d
 | Android | ![Android SDK](https://img.shields.io/badge/Android%20SDK-146547?style=flat-square&logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6538C8?style=flat-square&logo=kotlin&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-164852?style=flat-square&logo=gradle&logoColor=white) | Native Android Views and SpeechRecognizer; SharedPreferences for local storage. |
 | Backend prototype | ![Node.js](https://img.shields.io/badge/Node.js-2D6533?style=flat-square&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-155B83?style=flat-square&logo=sqlite&logoColor=white) | Optional speech and billing gateway in the source. This is not a claim of a live deployment or live payments. |
 
-**After transcription:** Match approved Dictionary entries → run local model review → check the suggestion → preview it before applying. Audio and History are not sent to the model. This is a post-transcription feature on Mac, not a new speech recognizer or a custom-trained model.
+On Mac, I kept speech recognition and AI review separate. Whisper handles the audio. The review only gets the transcript text and relevant approved spellings, not the audio or other drafts in History. It checks the suggestion and shows a preview. The original stays put unless I accept it.
 
 ## Design decision: Never paste into the wrong field
 
 <img src="assets/safe-insertion.svg" alt="Safe insertion on Mac: same field means insert; a changed field means keep the draft in History." width="960" />
 
-A dictated reply might finish processing after you’ve switched from a ticket editor to a chat. UtterDraft checks the destination before inserting. If the original field no longer matches, it keeps the transcript in History so you can review and paste it yourself.
+If I switch from a ticket editor to a chat while I’m dictating, the draft still belongs to the ticket. UtterDraft checks the original field before pasting. If the field has changed, I can find the draft in History and paste it myself.
 
-The same principle applies to recognition errors: if the app gets a name, deadline, or SIP code wrong, you can compare against the original recognition instead of losing it after cleanup.
+I keep the original recognition available too. If the cleaned-up draft gets a name, deadline, or SIP code wrong, I want to see what the recognizer heard before I decide what to keep.
 
-> **Development preview.** The source code is public. Test builds and user recordings are not public. This page doesn’t link to an App Store or Google Play release.
+> **Where it stands:** The source is public so you can read the code. Test builds and user recordings aren’t public, and there’s no App Store or Google Play release linked here.
 
 [← Back to Shreyam’s profile](https://github.com/Eern10)
