@@ -16,7 +16,7 @@ I build native apps that turn messy input into something you can use. In network
 
 **Browse source:** [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) · [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) · [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main)
 
-*Source links require access to the private repository.*
+
 
 ## Engineering notes
 
@@ -35,5 +35,7 @@ On Mac, UtterDraft checks the active field before it pastes. If you’ve switche
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-146547?style=flat-square&logo=langgraph&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-252525?style=flat-square&logo=ollama&logoColor=white) ![Qwen2.5 1.5B](https://img.shields.io/badge/Qwen2.5%201.5B-5941AE?style=flat-square&logo=qwen&logoColor=white) ![Dictionary RAG](https://img.shields.io/badge/Dictionary%20RAG-225C68?style=flat-square)
 
 Whisper transcribes the audio; the separate LangGraph workflow checks your approved Dictionary and offers a local AI formatting preview.
+
+[Mac AI review: design and tests](https://github.com/Eern10/skilltype/pull/3) (draft pull request).
 
 [See what each technology does →](SKILLTYPE.md#tech-stack)
