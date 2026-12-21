@@ -30,7 +30,7 @@ Captured from the running app in the iPhone 17 Pro Simulator. **Home → Start d
 
 | Platform source | What’s built | Still to verify |
 | --- | --- | --- |
-| [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) | Local dictation, editable history, phrase replacements, and checked insertion into supported editors | More field-switch and speech-accuracy testing in everyday use |
+| [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) | Local dictation, editable history, phrase replacements, and checked insertion into supported editors. [Mac AI review: design and tests](https://github.com/Eern10/skilltype/pull/3) (draft PR) | More field-switch and speech-accuracy testing in everyday use |
 | [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) | Recording, playback, transcript review and sharing; a separate typing keyboard | Dictation and keyboard on a physical iPhone |
 | [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main) | In-app dictation, local transcript history, and separate saved lists for tools | Offline speech across languages on physical phones |
 
@@ -54,6 +54,6 @@ A dictated reply might finish processing after you’ve switched from a ticket e
 
 The same principle applies to recognition errors: if the app gets a name, deadline, or SIP code wrong, you can compare against the original recognition instead of losing it after cleanup.
 
-> **Development preview.** This case study is public; the source links require access to the private repo. Test builds and user recordings are not public. This page doesn’t link to an App Store or Google Play release.
+> **Development preview.** The source code is public. Test builds and user recordings are not public. This page doesn’t link to an App Store or Google Play release.
 
 [← Back to Shreyam’s profile](https://github.com/Eern10)
