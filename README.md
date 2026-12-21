@@ -2,7 +2,7 @@
 
 # Shreyam Koner
 
-Hey, I’m Shreyam. I’m a Network Engineer in Kolkata, and I build apps. At work, a handover needs to tell the next person what went wrong and what to check next. A small detail like **SIP 480** is easy to miss in a voice note and useful when you’re troubleshooting.
+Hey, I’m Shreyam. I’m a Network Engineer in Kolkata, and I build apps.
 
 [Selected work](#selected-work) · [Engineering notes](#engineering-notes) · [Tech stack](#utterdraft-tech-stack)
 
