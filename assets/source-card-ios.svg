@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 177" width="320" height="177" role="img" aria-label="iPhone source code">
+<rect x="1" y="1" width="318" height="175" rx="19" fill="#1C383C" stroke="#C1EEE8" stroke-opacity=".32"/>
+<path d="M175 53h24l6-8 7 15 8-23 9 33 8-28 7 15 8-8h42" fill="none" stroke="#C1EEE8" stroke-width="1.5" opacity=".42"/>
+<g transform="translate(23 26)" fill="none" stroke="#C1EEE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="0" width="22" height="36" rx="6"/><path d="M17 5h6m-6 26h6"/></g>
+<g font-family="system-ui, sans-serif"><text x="295" y="29" text-anchor="end" fill="#C1EEE8" font-family="monospace" font-size="13" letter-spacing="1">02 / SOURCE</text>
+<text x="23" y="102" fill="#FAFCF8" font-size="36" font-weight="700">iPhone</text>
+<text x="24" y="128" fill="#C1EEE8" font-size="16">SwiftUI + AVFoundation</text>
+<path d="M24 143h272" stroke="#C1EEE8" stroke-opacity=".28"/><text x="24" y="162" fill="#C1EEE8" font-size="13" font-weight="600">Browse code</text><path d="M283 155h12m-5-5 5 5-5 5" stroke="#C1EEE8" stroke-width="1.5" fill="none"/></g></svg>
