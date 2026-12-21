@@ -2,7 +2,7 @@
 
 # Shreyam Koner
 
-I build native apps that turn messy input into something you can use. In network operations, I learned why that matters: a handover is only useful if the next person can find the exact error and knows what to do next.
+Hey, I’m Shreyam. I work in network operations in Kolkata, and I build apps. At work, a handover needs to tell the next person what went wrong and what to check next. A small detail like **SIP 480** is easy to miss in a voice note and useful when you’re troubleshooting.
 
 [Selected work](#selected-work) · [Engineering notes](#engineering-notes) · [Tech stack](#utterdraft-tech-stack)
 
@@ -10,7 +10,7 @@ I build native apps that turn messy input into something you can use. In network
 
 ### [UtterDraft](SKILLTYPE.md) · A voice workspace
 
-**Say it. Review it. Use it.** Record a thought, fix what speech recognition got wrong, and keep the draft for later. Mac dictation can run offline. There are separate native iPhone and Android builds.
+I built UtterDraft for the times it’s quicker to speak than type, but I still want to check the wording before I send anything. I started with the Mac app, where dictation can run offline, then built separate versions for iPhone and Android.
 
 **[See the iPhone demo →](SKILLTYPE.md#iphone-demo)** &nbsp; · &nbsp; [Read the case study](SKILLTYPE.md)
 
@@ -30,7 +30,7 @@ I build native apps that turn messy input into something you can use. In network
 
 [<img src="assets/safe-insertion.svg" alt="UtterDraft inserts the draft only if the text field still matches. If it changed, the draft stays in History." width="960" />](SKILLTYPE.md#design-decision-never-paste-into-the-wrong-field)
 
-On Mac, UtterDraft checks the active field before it pastes. If you’ve switched to a different field, it keeps your draft in History instead of dropping it into the wrong app. [Read the design decision](SKILLTYPE.md#design-decision-never-paste-into-the-wrong-field).
+Say I dictate a ticket update, then switch to chat before it’s ready. I don’t want that update pasted into chat. On Mac, UtterDraft checks the field again and saves the draft in History if I’ve moved away. [Read the design decision](SKILLTYPE.md#design-decision-never-paste-into-the-wrong-field).
 
 ## UtterDraft tech stack
 
@@ -42,7 +42,7 @@ On Mac, UtterDraft checks the active field before it pastes. If you’ve switche
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-146547?style=flat-square&logo=langgraph&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-252525?style=flat-square&logo=ollama&logoColor=white) ![Qwen2.5 1.5B](https://img.shields.io/badge/Qwen2.5%201.5B-5941AE?style=flat-square&logo=qwen&logoColor=white) ![Dictionary RAG](https://img.shields.io/badge/Dictionary%20RAG-225C68?style=flat-square)
 
-Whisper transcribes the audio; the separate LangGraph workflow checks your approved Dictionary and offers a local AI formatting preview.
+Whisper gets the words down. After that, a local LangGraph workflow looks up spellings I’ve approved in the Dictionary and offers a formatting preview. I can take the suggestion or leave my draft as it is.
 
 [Mac AI review: design and tests](https://github.com/Eern10/skilltype/pull/3) (draft pull request).
 
