@@ -12,7 +12,7 @@ Hey, I’m Shreyam. I’m a Network Engineer in Kolkata, and I build apps.
 
 I built UtterDraft for the times it’s quicker to speak than type, but I still want to check the wording before I send anything. I started with the Mac app, where dictation can run offline, then built separate versions for iPhone and Android.
 
-**[See the iPhone demo →](SKILLTYPE.md#iphone-demo)** &nbsp; · &nbsp; [Read the case study](SKILLTYPE.md)
+**[See the iPhone demo →](SKILLTYPE.md#iphone-demo)** &nbsp; · &nbsp; [Read the case study](SKILLTYPE.md) · [View the architecture](https://github.com/Eern10/UtterDraft/blob/main/docs/architecture/README.md)
 
 **Browse source:** [iPhone app](https://github.com/Eern10/skilltype/tree/ios-mvp/iOS/Sources) · [Mac app](https://github.com/Eern10/skilltype/tree/main/Sources) · [Android app](https://github.com/Eern10/skilltype/tree/android-mvp/Android/app/src/main)
 
